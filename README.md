@@ -6,5 +6,6 @@ Trabajos organizados por asignatura de Ingeniería Electrónica en la UTN Facult
 
 - [Técnicas Digitales III](digital-techniques-iii/README.md)
 - [Electrónica de Potencia](power-electronics/README.md)
+- [Sistemas de Televisión](television-systems/README.md)
 
 [Ver el trabajo en Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/trabajos-universitarios/filtros-ecg/)
